@@ -1,0 +1,7 @@
+/* Estilos de la seccion uno, se ubica en el area "uno" del grid */
+.uno{
+    height: auto;
+    width: auto;
+    background-color: aquamarine;
+    grid-area: uno;
+}

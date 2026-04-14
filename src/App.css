@@ -1,0 +1,29 @@
+/* Reset global: quita margenes y padding por defecto */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilos base del body */
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 10px;
+}
+
+/* Layout principal con CSS Grid */
+.container{
+  display: grid;
+  height: 100vh;
+ 
+  /* Define las areas del layout */
+  grid-template-areas: 
+  "header header header"
+  "nav nav nav"
+  "uno dos aside"
+  "footer footer footer";
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto 1fr auto;
+} 

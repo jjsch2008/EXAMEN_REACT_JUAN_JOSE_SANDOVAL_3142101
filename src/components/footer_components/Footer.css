@@ -1,0 +1,7 @@
+/* Estilos del footer, se ubica en el area "footer" del grid */
+.footer{
+    background-color: blue;
+    width: auto;
+    height: auto;
+    grid-area: footer;
+}

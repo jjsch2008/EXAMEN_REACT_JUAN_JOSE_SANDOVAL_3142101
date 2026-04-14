@@ -1,0 +1,8 @@
+/* Estilos del navbar con flexbox, se ubica en el area "nav" del grid */
+.nav{
+    background-color: blueviolet;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    grid-area: nav;
+}

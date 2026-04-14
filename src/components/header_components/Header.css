@@ -1,0 +1,6 @@
+/* Estilos del header, se ubica en el area "header" del grid */
+.header{
+    background-color: red;
+    
+    grid-area: header;
+}

@@ -1,0 +1,7 @@
+/* Estilos de la seccion dos, se ubica en el area "dos" del grid */
+.dos{
+    width: auto;
+    height: auto;
+    background-color: burlywood;
+    grid-area: dos;
+}

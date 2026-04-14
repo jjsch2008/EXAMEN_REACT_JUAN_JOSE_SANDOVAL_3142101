@@ -1,0 +1,10 @@
+/* Estilos del aside, se ubica en el area "aside" del grid */
+.aside{
+    width: auto;
+    height: auto;
+    background-color: aqua;
+    grid-area: aside;
+   
+    
+
+}
